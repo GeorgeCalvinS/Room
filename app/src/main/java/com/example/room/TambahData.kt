@@ -6,8 +6,10 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.example.room.DateHelper.getCurrentDate
+import com.example.room.database.Note
+import com.example.room.database.NoteRoomDatabase
 import com.example.room.databinding.ActivityTambahDataBinding
+import com.example.room.helper.DateHelper.getCurrentDate
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
